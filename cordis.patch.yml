@@ -1,0 +1,6 @@
+# dsh-az bundle patch layer.
+#   pnpm dsh web --patch ./dsh-az/cordis.patch.yml
+
+- insert:
+    - id: az
+      name: './src/index.js'
